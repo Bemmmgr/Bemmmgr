@@ -1,0 +1,10 @@
+# Private career materials (local-only)
+/private/
+
+# Local and private drafts
+*.private.md
+*.local.md
+
+# Common OS/editor files
+.DS_Store
+.vscode/
