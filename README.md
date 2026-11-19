@@ -1,25 +1,25 @@
-# Career Assets
+# Hi, I'm Steven
 
-A concise, public overview of my software engineering background, selected work, and project portfolio.
+I'm a software developer based in the Netherlands. This is my corner of GitHub: things I build, things I'm studying, and tools I fork to learn from.
 
-> **Status:** This repository is a starter template. Replace placeholders with verified information before publishing.
+## About me
 
-## About
+- Recently finished an MSc in Computer Science (Data Science) at Leiden University. My thesis looked at how to integrate LLMs into application frameworks.
+- Before that: a software engineering degree in China, and a year building enterprise supply chain software.
+- I mostly work on the web: React, TypeScript and Next.js on the front end, Java and Python on the back-end.
+- Curious about LLM-powered applications, and about fintech and web3 markets.
 
-Software engineering background with a focus on full-stack web development and practical AI/LLM application integration.
+## What you'll find here
 
-- [About](profile/about.md)
-- [Experience](profile/experience.md)
-- [Selected projects](profile/projects.md)
+- **Frontend learning path**: `frontend_part1`, `frontend-part2-js`, `frontend-part3-frame`, `frontend-part4-nextjs`. Practice repositories from teaching myself the web, from the basics and JavaScript up to React and Next.js.
+- **Java**: `javaRecap-toAdvance` goes back over Java fundamentals on the way to more advanced topics. `enterprise-financing-and-settlement-platform` is a Java project I'm planning.
+- **JavaScript**: `Advanced-js-lab`, exercises on more advanced JavaScript.
+- **Thesis work**: `ai4mde-llm-integration`, my master's thesis work on LLM integration, built on the research group's AI4MDE platform ([`ai4mde/studio`](https://github.com/ai4mde/studio)).
 
-## Resumes
+## Forks
 
-Resume drafts are kept private by default. Public, reviewed resume versions may be published under `resume/` later.
+I also fork tools and projects to read, run and learn from, including some around markets and finance. They are other people's work, not mine; filter my repositories by "Forks" to see them.
 
-## Projects
+## Find me
 
-Projects live in their **own repositories**. This repository contains only short descriptions and links.
-
----
-
-**Privacy:** Files in `private/` are ignored by Git. Do not put secrets or sensitive records in public Markdown. `.gitignore` does not remove files already committed in Git history.
+[LinkedIn](https://www.linkedin.com/in/stevenlee-nl) · [GitHub](https://github.com/Bemmmgr)

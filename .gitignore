@@ -8,3 +8,7 @@
 # Common OS/editor files
 .DS_Store
 .vscode/
+
+# Backups and archives
+_backup*/
+*.bak
