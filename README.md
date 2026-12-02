@@ -14,7 +14,7 @@ I'm a software developer based in the Netherlands. This is my corner of GitHub: 
 - **Frontend learning path**: `frontend_part1`, `frontend-part2-js`, `frontend-part3-frame`, `frontend-part4-nextjs`. Practice repositories from teaching myself the web, from the basics and JavaScript up to React and Next.js.
 - **Java**: `javaRecap-toAdvance` goes back over Java fundamentals on the way to more advanced topics. `enterprise-financing-and-settlement-platform` is a Java project I'm planning.
 - **JavaScript**: `Advanced-js-lab`, exercises on more advanced JavaScript.
-- **Thesis work**: `ai4mde-llm-integration`, my master's thesis work on LLM integration, built on the research group's AI4MDE platform ([`ai4mde/studio`](https://github.com/ai4mde/studio)).
+- **Thesis work**: [`ai4mde-llm-integration`](https://github.com/Bemmmgr/ai4mde-llm-integration), *Design Patterns for LLM Integration in Application Frameworks*. A catalogue of LLM integration patterns and a reference architecture, with seven of the patterns built into the research group's AI4MDE platform ([`ai4mde/studio`](https://github.com/ai4mde/studio)): LLM features declared on a domain model are generated into working Django apps.
 
 ## Forks
 
