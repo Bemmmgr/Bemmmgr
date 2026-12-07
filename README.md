@@ -1,25 +1,35 @@
 # Hi, I'm Steven
 
-I'm a software developer based in the Netherlands. This is my corner of GitHub: things I build, things I'm studying, and tools I fork to learn from.
+Software developer in the Netherlands. This is my corner of GitHub: things I build, things I'm learning, and projects I fork to read and run.
 
 ## About me
 
-- Recently finished an MSc in Computer Science (Data Science) at Leiden University. My thesis looked at how to integrate LLMs into application frameworks.
-- Before that: a software engineering degree in China, and a year building enterprise supply chain software.
-- I mostly work on the web: React, TypeScript and Next.js on the front end, Java and Python on the back-end.
-- Curious about LLM-powered applications, and about fintech and web3 markets.
+- MSc in Computer Science (Data Science), Leiden University, 2026. My thesis looked at design patterns for integrating LLMs into application frameworks.
+- Before that: a BEng in Software Engineering in China, then a year working on enterprise supply chain software.
+- I mostly build for the web: React, TypeScript and Next.js on the front end; Node.js, Python and Java on the back end.
+- Interested in LLM-based applications, and in fintech and how markets work.
 
-## What you'll find here
+## Projects
 
-- **Frontend learning path**: `frontend_part1`, `frontend-part2-js`, `frontend-part3-frame`, `frontend-part4-nextjs`. Practice repositories from teaching myself the web, from the basics and JavaScript up to React and Next.js.
-- **Java**: `javaRecap-toAdvance` goes back over Java fundamentals on the way to more advanced topics. `enterprise-financing-and-settlement-platform` is a Java project I'm planning.
-- **JavaScript**: `Advanced-js-lab`, exercises on more advanced JavaScript.
-- **Thesis work**: [`ai4mde-llm-integration`](https://github.com/Bemmmgr/ai4mde-llm-integration), *Design Patterns for LLM Integration in Application Frameworks*. A catalogue of LLM integration patterns and a reference architecture, with seven of the patterns built into the research group's AI4MDE platform ([`ai4mde/studio`](https://github.com/ai4mde/studio)): LLM features declared on a domain model are generated into working Django apps.
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Lodgekeeper](https://github.com/Bemmmgr/Lodgekeeper) · [demo](https://lodgekeeper-delta.vercel.app) | Operations dashboard for a small cabin-rental business: bookings, an occupancy calendar, check-in/out and analytics, with staff roles enforced in the database. | React, TypeScript, TanStack Query, Supabase |
+| [Spaak](https://github.com/Bemmmgr/Spaak) · [demo](https://spaak.vercel.app) | Dutch/English webshop for bike parts: catalogue, checkout with Stripe and PayPal, the EU withdrawal flow, discount codes and an admin for fulfilment. | Next.js, TypeScript, Prisma, PostgreSQL |
+| [ai4mde-llm-integration](https://github.com/Bemmmgr/ai4mde-llm-integration) | My thesis work, a fork of [ai4mde/studio](https://github.com/ai4mde/studio): LLM features declared on a domain model are generated into working Django applications. | Python, Django, React |
+| [enterprise-financing-and-settlement-platform](https://github.com/Bemmmgr/enterprise-financing-and-settlement-platform) | In progress: a payables finance platform focused on financing workflows, payment reliability and reconciliation. | Java, Spring Boot, React |
+
+The demos run in test mode with sample data that resets regularly.
+
+## Learning
+
+- [`javaRecap-toAdvance`](https://github.com/Bemmmgr/javaRecap-toAdvance): going back over Java and on to Spring Boot, databases and testing.
+- [`Advanced-js-lab`](https://github.com/Bemmmgr/Advanced-js-lab): JavaScript syntax, data structures and algorithms.
+- [`frontend_part1`](https://github.com/Bemmmgr/frontend_part1), [`frontend-part2-js`](https://github.com/Bemmmgr/frontend-part2-js): where I started, with HTML, CSS and JavaScript.
 
 ## Forks
 
-I also fork tools and projects to read, run and learn from, including some around markets and finance. They are other people's work, not mine; filter my repositories by "Forks" to see them.
+I also fork tools and projects to read, run and learn from, some of them about markets and finance. They are other people's work; filter my repositories by *Forks* to see them.
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/stevenlee-nl) · [GitHub](https://github.com/Bemmmgr)
+[LinkedIn](https://www.linkedin.com/in/stevenlee-nl)
