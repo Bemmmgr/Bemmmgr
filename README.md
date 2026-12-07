@@ -24,6 +24,7 @@ The demos run in test mode with sample data that resets regularly.
 
 - [`javaRecap-toAdvance`](https://github.com/Bemmmgr/javaRecap-toAdvance): going back over Java and on to Spring Boot, databases and testing.
 - [`Advanced-js-lab`](https://github.com/Bemmmgr/Advanced-js-lab): JavaScript syntax, data structures and algorithms.
+- [`frontend-part3-react`](https://github.com/Bemmmgr/frontend-part3-react): React and TypeScript practice, from small exercises to full apps.
 - [`frontend_part1`](https://github.com/Bemmmgr/frontend_part1), [`frontend-part2-js`](https://github.com/Bemmmgr/frontend-part2-js): where I started, with HTML, CSS and JavaScript.
 
 ## Forks
